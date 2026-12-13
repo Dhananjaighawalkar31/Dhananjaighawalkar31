@@ -171,11 +171,11 @@ Deploy   : Docker
 <a href="https://github.com/Dhananjaighawalkar31/Java-DSA">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dhananjaighawalkar31&repo=Java-DSA&theme=tokyonight&hide_border=true" width="49%" />
 </a>
-<a href="https://github.com/Dhananjaighawalkar31/CodeForces">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dhananjaighawalkar31&repo=CodeForces&theme=tokyonight&hide_border=true" width="49%" />
+<a href="https://github.com/Dhananjaighawalkar31/Java-Journey">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Dhananjaighawalkar31&repo=Java-Journey&theme=tokyonight&hide_border=true" width="49%" />
 </a>
 
-<sub>DSA revision handbooks and dry runs in Java &nbsp;•&nbsp; Working through the CP-31 Codeforces sheet</sub>
+<sub>DSA revision handbooks and dry runs in Java &nbsp;•&nbsp; LeetCode solutions in Java, built through feature branches and PRs</sub>
 
 </div>
 
